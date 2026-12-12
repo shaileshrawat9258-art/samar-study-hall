@@ -1,0 +1,6 @@
+{
+  "name": "Maison Belvédère",
+  "description": "Bespoke architectural listening chambers, hand-cast brass acoustic instruments, and private salon architecture inspired by Modern Art Deco.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
